@@ -2,9 +2,12 @@ package pl.wszib.programowaniewspolbiezne;
 
 public class Main {
     public static void main(String[] args) {
-        Bufor buf = new Bufor(10);
-        Konsument konsument = new Konsument(buf);
-        Producent producent = new Producent(buf);
+        int amount = 100;
+        int buffer_size = 10;
+
+        Bufor buf = new Bufor(buffer_size);
+        Konsument konsument = new Konsument(buf, amount);
+        Producent producent = new Producent(buf, amount);
 
         konsument.start();
         producent.start();
