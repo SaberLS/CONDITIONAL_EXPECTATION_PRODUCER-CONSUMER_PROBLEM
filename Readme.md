@@ -26,8 +26,8 @@ Autor niniejszego repozytorium **nie jest autorem zadań**, a jedynie autorem
 
 ## 🧮 Zakres zadań
 
-1.  [ ] **rozwiązanie problemu producentów-konsumentów przy pomocy monitorów**
-        Celem zadania jest zaimplementowanie klasycznego problemu
-        Producent–Konsument z wykorzystaniem monitorów, czyli mechanizmu
-        synchronizacji dostępnego w Javie poprzez słowa kluczowe synchronized,
-        wait() oraz notifyAll().
+1.  [ X ] **rozwiązanie problemu producentów-konsumentów przy pomocy monitorów**
+    Celem zadania jest zaimplementowanie klasycznego problemu
+    Producent–Konsument z wykorzystaniem monitorów, czyli mechanizmu
+    synchronizacji dostępnego w Javie poprzez słowa kluczowe synchronized,
+    wait() oraz notifyAll().
